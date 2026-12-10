@@ -297,7 +297,7 @@ GEM
     sanitize (7.0.2)
       crass (~> 1.0.8)
       nokogiri (>= 1.19.7)
-    semantic_logger (5.2.0)
+    semantic_logger (5.4.0)
       concurrent-ruby (~> 1.0)
       logger (~> 1.5)
     sequel (5.111.1)
