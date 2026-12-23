@@ -122,7 +122,7 @@ GEM
       net-ssh (>= 2.6.5, < 9.0.0)
     net-sftp (4.1.0)
       net-ssh (>= 5.0.0, < 9.0.0)
-    net-ssh (8.2.0)
+    net-ssh (8.3.0)
       logger
       openssl (>= 3.2.0)
     nio4r (2.7.5)
@@ -132,7 +132,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    openssl (4.0.2)
+    openssl (4.1.0)
     opentelemetry-api (1.12.0)
       logger
     opentelemetry-common (0.25.2)
